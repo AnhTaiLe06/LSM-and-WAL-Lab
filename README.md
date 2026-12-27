@@ -1,5 +1,7 @@
 # LSM & WAL Lab
 
+**Live Demo:** https://anhtaile06.github.io/LSM-and-WAL-Lab/
+
 An interactive **Log-Structured Merge-tree (LSM) & Write-Ahead Log (WAL)** storage engine visualizer built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Features
