@@ -30,7 +30,7 @@ export const WalPanel: React.FC<WalPanelProps> = ({
     <section
       aria-label="Write-Ahead Log"
       data-testid="wal-panel"
-      className="flex flex-col overflow-hidden rounded-lg border border-[#222736] bg-[#11151e] min-h-[240px]"
+      className="flex flex-col overflow-hidden rounded-lg border border-[#222736] bg-[#11151e] min-h-[240px] lg:h-full lg:min-h-0"
     >
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#1d2331] px-4 py-2.5">

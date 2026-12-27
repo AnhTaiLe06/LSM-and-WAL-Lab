@@ -39,7 +39,7 @@ export const MemTablePanel: React.FC<MemTablePanelProps> = ({
     <section
       aria-label="In-Memory MemTable"
       data-testid="memtable-panel"
-      className={`relative flex flex-col overflow-hidden rounded-lg border bg-[#11151e] transition-all duration-200 min-h-[240px] ${highlightRing} ${
+      className={`relative flex flex-col overflow-hidden rounded-lg border bg-[#11151e] transition-all duration-200 min-h-[240px] lg:h-full lg:min-h-0 ${highlightRing} ${
         crashed ? 'animate-crash' : ''
       }`}
     >

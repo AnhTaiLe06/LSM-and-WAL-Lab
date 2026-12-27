@@ -337,7 +337,7 @@ export function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#0b0d12] text-slate-100 lg:h-screen lg:overflow-hidden">
+    <div className="flex min-h-screen flex-col bg-[#0b0d12] text-slate-100">
       {/* Panel 1: Command Console & Controls */}
       <CommandConsole
         keyInput={keyInput}
@@ -419,10 +419,10 @@ export function App() {
       </div>
 
       {/* Main Workspace (Panels 2, 3, and 4) */}
-      <main className="mx-auto flex w-full max-w-[1600px] flex-1 flex-col gap-3 px-3.5 pb-3.5 pt-2.5 lg:min-h-0">
+      <main className="mx-auto flex w-full max-w-[1600px] flex-1 flex-col gap-3 px-3.5 pb-3.5 pt-2.5">
         {/* Top Row: MemTable (Panel 2) + WAL (Panel 3) */}
-        <div className="grid flex-1 grid-cols-1 gap-3 lg:grid-cols-12 lg:min-h-0">
-          <div className="flex flex-col lg:col-span-5 lg:min-h-0">
+        <div className="grid grid-cols-1 gap-3 lg:h-[320px] lg:grid-cols-12 xl:h-[360px]">
+          <div className="flex flex-col lg:col-span-5 lg:min-h-0 lg:h-full">
             <MemTablePanel
               entries={engine.memtable}
               threshold={engine.memtableThreshold}
@@ -433,7 +433,7 @@ export function App() {
               onSelectKey={handleSelectKeyFromPanel}
             />
           </div>
-          <div className="flex flex-col lg:col-span-7 lg:min-h-0">
+          <div className="flex flex-col lg:col-span-7 lg:min-h-0 lg:h-full">
             <WalPanel
               records={engine.wal}
               corruptLastEnabled={corruptLastEnabled}
