@@ -1,0 +1,1 @@
+{"name":"LSM \u0026 WAL Lab","description":"Interactive visual simulator of a disk-backed LSM-Tree and Write-Ahead Log storage engine using 4 KB pages.","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
