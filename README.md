@@ -1,7 +1,5 @@
 # LSM & WAL Lab
 
-> **Note:** This is a **100% vibecoded project** created purely to experiment with and test AI coding agents and tools.
-
 An interactive **Log-Structured Merge-tree (LSM) & Write-Ahead Log (WAL)** storage engine visualizer built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Features
